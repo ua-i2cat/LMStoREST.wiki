@@ -105,9 +105,7 @@ Configures an existing filter (each filter has its own actions defined, check th
             ]
 
 ####Create a path of filters
-Create a path of filters. A path can be a master path or an slave one, as shown:
-
-**Master path**
+Create a path of filters. Value -1 for orgWriterId or dstReaderId means setting default values (no specific one).
 
     POST http://localhost:8080/api/createPath
     JSON    { 
