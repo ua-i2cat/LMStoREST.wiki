@@ -10,6 +10,7 @@ Clone the git repository
 
 Install dependencies
 
+    apt-get install npm nodejs
     npm install
     
 Run the middleware:
